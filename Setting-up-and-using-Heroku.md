@@ -6,6 +6,9 @@
 4. Run the command `heroku login`. Enter in your Heroku account credentials.
 5. Run the command `heroku git:remote -a pique-developer`. 
 
+# Locally simulating a server
+1. Run the command `heroku local` and visit `localhost:5000`, or use whatever port your environment has on by default.
+
 # Deploying changes to the server
 1. Add and commit as usual.
 2. Run the command `git push heroku master`. This will push to the new heroku/master branch, which links to our remote heroku repository.
